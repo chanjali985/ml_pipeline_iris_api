@@ -31,7 +31,71 @@ Test the deployed API here:
 
 ```bash
 git clone https://github.com/chanjali11/iris-ml-api.git
-cd iris-ml-api
-docker build -t iris-api .
-docker run -d -p 8000:8000 iris-api
+cd iris-ml-a##
+
 ```
+
+## 🐳 Docker Instructions
+
+### 📦 Step 2: Build the Docker Image
+
+```bash
+docker build -t iris-api .
+```
+
+### 🐳 Step 3: Run the Docker Container
+
+```bash
+docker run -d -p 8000:8000 --name iris-api-container iris-api
+```
+
+### 🌐 Step 4: Access the API Docs
+
+Open your browser and visit:
+📄 http://localhost:8000/docs
+
+## ☁️ Deployment
+
+This project is deployed using Render. Render automatically detects the Dockerfile and runs your app.
+
+## 📚 API Endpoints
+
+| Method | Endpoint | Description                |
+| ------ | -------- | -------------------------- |
+| GET    | /        | Health check (optional)    |
+| POST   | /predict | Predict Iris species       |
+| GET    | /logs    | Retrieve logs (if enabled) |
+
+Use the Swagger UI at `/docs` to interact with them.
+
+## 📁 Project Structure
+
+```iris-ml-api/
+│
+├── app/
+│   ├── routes/
+│   ├── services/
+│   ├── schemas/
+│   ├── middleware/
+│   └── models/
+│
+├── tests/
+├── logs/
+├── Dockerfile
+├── requirements.txt
+└── README.md
+```
+
+## 🧠 Built With
+
+FastAPI
+
+Scikit-learn
+
+Docker
+
+Render
+
+### ⭐️ Show Some Love
+
+If you like this project, give it a ⭐ on GitHub!
