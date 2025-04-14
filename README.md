@@ -31,7 +31,7 @@ Test the deployed API here:
 
 ```bash
 git clone https://github.com/chanjali11/iris-ml-api.git
-cd iris-ml-a##
+cd iris-ml-api
 
 ```
 
