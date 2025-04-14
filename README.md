@@ -85,8 +85,11 @@ Use the Swagger UI at `/docs` to interact with them.
 
 ## 🧠 Built With
 FastAPI
+
 Scikit-learn
+
 Docker
+
 Render
 
 ### ⭐️ Show Some Love
