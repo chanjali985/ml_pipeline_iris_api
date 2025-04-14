@@ -1,0 +1,57 @@
+2025-04-10 11:17:45,168 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 11:17:45,194 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 11:28:33,861 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 1.0, 'petal_length': 0.0, 'petal_width': 1.0}
+2025-04-10 11:28:33,868 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 11:28:44,749 - INFO - Received input: {'sepal_length': 1.0, 'sepal_width': 1.0, 'petal_length': 1.0, 'petal_width': 1.0}
+2025-04-10 11:28:44,756 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 11:30:09,246 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 11:30:09,261 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 11:33:19,124 - INFO - Received input: {'sepal_length': 6.7, 'sepal_width': 3.0, 'petal_length': 5.2, 'petal_width': 2.3}
+2025-04-10 11:33:19,131 - INFO - Prediction result: virginica (index: 2)
+2025-04-10 11:53:52,918 - INFO - Received input: {'sepal_length': 6.7, 'sepal_width': 3.0, 'petal_length': 5.2, 'petal_width': 2.3}
+2025-04-10 11:53:52,927 - INFO - Prediction result: virginica (index: 2)
+2025-04-10 12:02:24,152 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 12:02:24,161 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:02:26,278 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 12:02:26,287 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:02:27,575 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 12:02:27,582 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:02:37,235 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 12:02:37,241 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:05:55,268 - INFO - Received input: {'sepal_length': 2.3, 'sepal_width': 1.6, 'petal_length': 1.3, 'petal_width': 2.3}
+2025-04-10 12:05:55,277 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:05:59,410 - INFO - Received input: {'sepal_length': 2.3, 'sepal_width': 1.6, 'petal_length': 1.3, 'petal_width': 2.3}
+2025-04-10 12:05:59,417 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:06:00,932 - INFO - Received input: {'sepal_length': 2.3, 'sepal_width': 1.6, 'petal_length': 1.3, 'petal_width': 2.3}
+2025-04-10 12:06:00,939 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:06:02,340 - INFO - Received input: {'sepal_length': 2.3, 'sepal_width': 1.6, 'petal_length': 1.3, 'petal_width': 2.3}
+2025-04-10 12:06:02,347 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:11:14,545 - INFO - POST /predict/ - Status: 404 - Duration: 0.0003s
+2025-04-10 12:11:29,579 - INFO - GET /docs - Status: 200 - Duration: 0.0012s
+2025-04-10 12:11:29,645 - INFO - GET /openapi.json - Status: 200 - Duration: 0.0049s
+2025-04-10 12:11:45,099 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 12:11:45,107 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:11:45,108 - INFO - POST /iris/ - Status: 200 - Duration: 0.0114s
+2025-04-10 12:11:47,375 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 12:11:47,382 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:11:47,383 - INFO - POST /iris/ - Status: 200 - Duration: 0.0085s
+2025-04-10 12:11:55,591 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-10 12:11:55,598 - INFO - Prediction result: setosa (index: 0)
+2025-04-10 12:11:55,599 - INFO - POST /iris/ - Status: 200 - Duration: 0.0088s
+2025-04-11 12:21:28,173 - INFO - GET /docs - Status: 200 - Duration: 0.0006s
+2025-04-11 12:21:28,250 - INFO - GET /openapi.json - Status: 200 - Duration: 0.0044s
+2025-04-11 12:21:43,237 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-11 12:21:43,265 - INFO - Prediction result: setosa (index: 0)
+2025-04-11 12:21:43,265 - INFO - POST /iris/ - Status: 200 - Duration: 0.0315s
+2025-04-11 12:36:24,568 - INFO - Received input: {'sepal_length': 6.5, 'sepal_width': 5.7, 'petal_length': 3.6, 'petal_width': 2.4}
+2025-04-11 12:36:24,574 - INFO - Prediction result: virginica (index: 2)
+2025-04-11 12:36:24,575 - INFO - POST /iris/ - Status: 200 - Duration: 0.0082s
+2025-04-11 15:49:19,389 - INFO - GET /docs - Status: 200 - Duration: 0.0006s
+2025-04-11 15:49:19,496 - INFO - GET /openapi.json - Status: 200 - Duration: 0.0034s
+2025-04-11 15:49:27,966 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-11 15:49:27,971 - INFO - Prediction result: setosa (index: 0)
+2025-04-11 15:49:27,972 - INFO - POST /iris/ - Status: 200 - Duration: 0.0078s
+2025-04-11 15:49:29,643 - INFO - Received input: {'sepal_length': 0.0, 'sepal_width': 0.0, 'petal_length': 0.0, 'petal_width': 0.0}
+2025-04-11 15:49:29,648 - INFO - Prediction result: setosa (index: 0)
+2025-04-11 15:49:29,649 - INFO - POST /iris/ - Status: 200 - Duration: 0.0063s
+2025-04-11 15:51:15,270 - INFO - POST /iris/ - Status: 422 - Duration: 0.0007s

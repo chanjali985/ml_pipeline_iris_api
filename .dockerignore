@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+*.log
+*.sqlite3
+*.ipynb
+.DS_Store
+.vscode/
+pytest_cache/
