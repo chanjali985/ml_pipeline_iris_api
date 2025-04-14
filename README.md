@@ -54,15 +54,19 @@ Open your browser and visit:
 This project is deployed using Render. Render automatically detects the Dockerfile and runs your app.
 
 ## 📚 API Endpoints
-Method	Endpoint	Description
-GET	/	Health check (optional)
-POST	/predict	Predict Iris species
-GET	/logs	Retrieve logs (if enabled)
-Use the Swagger UI at /docs to interact with them.
+
+| Method | Endpoint        | Description                    |
+|--------|-----------------|--------------------------------|
+| GET    | /               | Health check (optional)        |
+| POST   | /predict        | Predict Iris species           |
+| GET    | /logs           | Retrieve logs (if enabled)     |
+
+Use the Swagger UI at `/docs` to interact with them.
+
 
 
 ## 📁 Project Structure
-iris-ml-api/
+```iris-ml-api/
 │
 ├── app/
 │   ├── routes/
@@ -76,16 +80,13 @@ iris-ml-api/
 ├── Dockerfile
 ├── requirements.txt
 └── README.md
-
+```
 
 
 ## 🧠 Built With
 FastAPI
-
 Scikit-learn
-
 Docker
-
 Render
 
 ### ⭐️ Show Some Love
